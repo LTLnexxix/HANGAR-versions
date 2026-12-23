@@ -1,6 +1,6 @@
 {
-    "version":  "0.6.1",
-    "file":  "Hangar-0.6.1.exe",
-    "sha256":  "3495bff2df226c1180ca928a2d6692d919ebde9158863db25efe3509db56e831",
-    "notes":  "Serveurs et modpacks NeoForge et Quilt, modpacks CurseForge, modpacks mieux réparés au démarrage."
+    "version":  "0.7.0",
+    "file":  "Hangar-0.7.0.exe",
+    "sha256":  "7156ab49e5f850bff3af14e03bfd39ad1ecf1afd3f1868fc371e6bc423426818",
+    "notes":  "Nouvelle page Hébergeur (allumer, arrêter et console d’un serveur loué), Gestion disque et désinstallation, Gestion PC (capteurs, éclairage, watercooling, ventilateurs), accueil personnalisable, style Liquid Glass, consommation très réduite."
 }
