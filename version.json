@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.0",
-    "file":  "Hangar-0.7.0.exe",
-    "sha256":  "7156ab49e5f850bff3af14e03bfd39ad1ecf1afd3f1868fc371e6bc423426818",
-    "notes":  "Nouvelle page Hébergeur (allumer, arrêter et console d’un serveur loué), Gestion disque et désinstallation, Gestion PC (capteurs, éclairage, watercooling, ventilateurs), accueil personnalisable, style Liquid Glass, consommation très réduite."
+    "version":  "0.8.0",
+    "file":  "Hangar-0.8.0.exe",
+    "sha256":  "0ca46a9aa737079529a9217d82d8aea4f908b96dd2195d65c00048bed090c0f2",
+    "notes":  "Nouveau thème Windows Givria (à activer dans Hangar) : barre du haut et Dock en verre sur tous les écrans, centre de contrôle, recherche, widgets, notifications, Alt+Tab, bulle de volume, mode jour et nuit et trois fonds d’écran. Nouvelle page Installation : composants Windows et logiciels d’un coup. Serveur loué : joueurs, réglages, sauvegardes, tâches et modpacks."
 }
