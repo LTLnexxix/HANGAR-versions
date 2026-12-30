@@ -1,6 +1,6 @@
 {
-    "version":  "0.8.0",
-    "file":  "Hangar-0.8.0.exe",
-    "sha256":  "0ca46a9aa737079529a9217d82d8aea4f908b96dd2195d65c00048bed090c0f2",
-    "notes":  "Nouveau thème Windows Givria (à activer dans Hangar) : barre du haut et Dock en verre sur tous les écrans, centre de contrôle, recherche, widgets, notifications, Alt+Tab, bulle de volume, mode jour et nuit et trois fonds d’écran. Nouvelle page Installation : composants Windows et logiciels d’un coup. Serveur loué : joueurs, réglages, sauvegardes, tâches et modpacks."
+    "version":  "0.8.1",
+    "file":  "Hangar-0.8.1.exe",
+    "sha256":  "ec13d28604682c50d566e551e2d025bf9a8679c62603381054cc8859ca47bbea",
+    "notes":  "Thème Givria : la touche Windows ouvre un menu Démarrer en verre (épinglés, fichiers récents, toutes les applications). Menus du clic droit en verre sur le bureau, les fichiers et les icônes. La flèche du haut ferme entièrement les applications en arrière-plan. Boule sur les réglages Écran et Son."
 }
