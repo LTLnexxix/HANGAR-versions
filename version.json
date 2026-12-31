@@ -1,6 +1,6 @@
 {
-    "version":  "0.9.1",
-    "file":  "Hangar-0.9.1.exe",
-    "sha256":  "5de79e7ad59539537bb3af1018631e648a94ffa300f731165ebd6bdd07061a06",
-    "notes":  "Givria : copies et remplacements en verre, Ctrl+Z dans l’explorateur, fenêtres Enregistrer et Ouvrir des logiciels administrateur, et bien moins de consommation au repos."
+    "version":  "0.10.0",
+    "file":  "Hangar-0.10.0.exe",
+    "sha256":  "bf8fa03d53d2740925d11a92f6beb99466cf04cce7de3b04e1454a238824c113",
+    "notes":  "Le thème Windows devient Givria, une application à part. Téléchargez-la en un clic depuis la nouvelle page Givria de Hangar : vos réglages et votre Dock y sont repris."
 }
