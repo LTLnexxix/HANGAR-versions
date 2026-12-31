@@ -1,6 +1,6 @@
 {
-    "version":  "0.8.1",
-    "file":  "Hangar-0.8.1.exe",
-    "sha256":  "ec13d28604682c50d566e551e2d025bf9a8679c62603381054cc8859ca47bbea",
-    "notes":  "Thème Givria : la touche Windows ouvre un menu Démarrer en verre (épinglés, fichiers récents, toutes les applications). Menus du clic droit en verre sur le bureau, les fichiers et les icônes. La flèche du haut ferme entièrement les applications en arrière-plan. Boule sur les réglages Écran et Son."
+    "version":  "0.9.0",
+    "file":  "Hangar-0.9.0.exe",
+    "sha256":  "bdf9c65bd12a8c58d341436f0c0cc200dc134814428d8cdbebadb0041a528928",
+    "notes":  "Thème Givria : un explorateur de fichiers en verre remplace celui de Windows. Vues icônes, liste et colonnes, aperçu avec Espace, onglets, renommage, sélection multiple et glisser-déposer. Les fenêtres Enregistrer et Ouvrir de vos logiciels passent aussi en verre, et les dossiers du bureau deviennent bleus tant que le thème est activé."
 }
