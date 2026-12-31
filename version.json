@@ -1,6 +1,6 @@
 {
-    "version":  "0.9.0",
-    "file":  "Hangar-0.9.0.exe",
-    "sha256":  "bdf9c65bd12a8c58d341436f0c0cc200dc134814428d8cdbebadb0041a528928",
-    "notes":  "Thème Givria : un explorateur de fichiers en verre remplace celui de Windows. Vues icônes, liste et colonnes, aperçu avec Espace, onglets, renommage, sélection multiple et glisser-déposer. Les fenêtres Enregistrer et Ouvrir de vos logiciels passent aussi en verre, et les dossiers du bureau deviennent bleus tant que le thème est activé."
+    "version":  "0.9.1",
+    "file":  "Hangar-0.9.1.exe",
+    "sha256":  "5de79e7ad59539537bb3af1018631e648a94ffa300f731165ebd6bdd07061a06",
+    "notes":  "Givria : copies et remplacements en verre, Ctrl+Z dans l’explorateur, fenêtres Enregistrer et Ouvrir des logiciels administrateur, et bien moins de consommation au repos."
 }
