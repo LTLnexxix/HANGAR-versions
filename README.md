@@ -4,4 +4,4 @@ Téléchargement : [Hangar-0.10.0.exe](https://github.com/LTLnexxix/HANGAR-versi
 
 # Givria
 
-Téléchargement : [Givria-1.0.0.exe](https://github.com/LTLnexxix/HANGAR-versions/raw/main/Givria-1.0.0.exe)
+Téléchargement : [Givria-1.0.1.exe](https://github.com/LTLnexxix/HANGAR-versions/raw/main/Givria-1.0.1.exe)

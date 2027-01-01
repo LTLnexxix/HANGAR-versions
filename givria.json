@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.0",
-    "file":  "Givria-1.0.0.exe",
-    "sha256":  "810ceb4fa0661bca9ca00381e2c6abe2f6dc55cb0044554e5ef3efbe914f9120",
-    "notes":  "Première version de Givria en application séparée : Dock, barre du haut, îlot, menu Démarrer, explorateur et notifications en verre, avec sa fenêtre de réglages."
+    "version":  "1.0.1",
+    "file":  "Givria-1.0.1.exe",
+    "sha256":  "672dac25e068590238ec74df2b606d8de0e937905f88f599e835dceafe23dec5",
+    "notes":  "Vos données sont maintenant dans AppData\\Local : plus aucun dossier à cté du programme. Les anciennes sont reprises toutes seules au premier lancement."
 }
