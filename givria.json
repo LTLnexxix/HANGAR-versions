@@ -2,5 +2,5 @@
     "version":  "1.0.1",
     "file":  "Givria-1.0.1.exe",
     "sha256":  "672dac25e068590238ec74df2b606d8de0e937905f88f599e835dceafe23dec5",
-    "notes":  "Vos données sont maintenant dans AppData\\Local : plus aucun dossier à cté du programme. Les anciennes sont reprises toutes seules au premier lancement."
+    "notes":  "Vos données sont maintenant dans AppData\\Local : plus aucun dossier à côté du programme. Les anciennes sont reprises toutes seules au premier lancement."
 }

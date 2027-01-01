@@ -2,5 +2,5 @@
     "version":  "0.10.1",
     "file":  "Hangar-0.10.1.exe",
     "sha256":  "ec6402e6b870e3ce910f5fb6d081d3b8b787d985f8a2426d606c6f4d83baae40",
-    "notes":  "Vos données sont maintenant dans AppData\\Local : plus aucun dossier à cté du programme. Les anciennes sont reprises toutes seules au premier lancement."
+    "notes":  "Vos données sont maintenant dans AppData\\Local : plus aucun dossier à côté du programme. Les anciennes sont reprises toutes seules au premier lancement."
 }
