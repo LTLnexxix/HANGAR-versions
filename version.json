@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.0",
-    "file":  "Hangar-0.10.0.exe",
-    "sha256":  "bf8fa03d53d2740925d11a92f6beb99466cf04cce7de3b04e1454a238824c113",
-    "notes":  "Le thème Windows devient Givria, une application à part. Téléchargez-la en un clic depuis la nouvelle page Givria de Hangar : vos réglages et votre Dock y sont repris."
+    "version":  "0.10.1",
+    "file":  "Hangar-0.10.1.exe",
+    "sha256":  "ec6402e6b870e3ce910f5fb6d081d3b8b787d985f8a2426d606c6f4d83baae40",
+    "notes":  "Vos données sont maintenant dans AppData\\Local : plus aucun dossier à cté du programme. Les anciennes sont reprises toutes seules au premier lancement."
 }
